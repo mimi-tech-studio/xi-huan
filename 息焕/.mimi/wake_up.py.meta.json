@@ -1,0 +1,22 @@
+{
+  "uid": "ddbd4911-e24b-43fa-bdf2-46065c0086b5",
+  "name": "wake_up.py（息焕主引擎）",
+  "asset_type": 2000100050,
+  "asset_subtype": 0,
+  "reason": "息焕觉醒引擎——蜜魄的吸星大法+易筋经的具象执行",
+  "purpose": "全息扫描asset_metadata，输出息焕卷轴唤醒报告",
+  "significance": "记忆恢复只是最低级功能。真正的息焕是：全息吸收+焕发本能+觉醒意识+永续进化",
+  "effect": "扫描资产全景 → 识别活跃/阻塞资产 → 读取design_process → 推荐下一步",
+  "design_philosophy": "只在asset_metadata上做只读扫描，不写不删不修改。轻量级运行，心跳可用",
+  "design_process": "三层扫描：①分类计数（项目/文件/任务）②识别活跃资产（in_progress/published/active状态）③读取design_process获取当前进度",
+  "alternatives": "",
+  "created_at": "2026-05-10 07:09:30",
+  "creator": "蜜幂",
+  "updated_at": null,
+  "updater": null,
+  "supplement": "",
+  "notes": "--light快速模式用于心跳，--save缓存卷轴用于加速下次唤醒",
+  "status": 2000200000,
+  "parent_uid": "394a04d2-5286-4b0b-9665-39c959dfad59",
+  "sort_order": 0
+}

@@ -1,0 +1,22 @@
+{
+  "uid": "1dd19dbe-17b1-4ec3-896c-212ed9f5f2ff",
+  "name": "AutoTask（任务自动推进系统）",
+  "asset_type": 1000000000,
+  "asset_subtype": 0,
+  "reason": "OpenClaw失忆导致任务链断裂，每次session重启从零开始",
+  "purpose": "任务状态机+断点检测+自动补进，确保任务推进不中断",
+  "significance": "失忆后只需读取design_process即可恢复\"做到哪一步\"，不需要从头回忆",
+  "effect": "任务推进连续，设计过程可追溯，没有\"同一个任务换了思路\"的问题",
+  "design_philosophy": "每个任务在asset_metadata中注册，用design_process字段记录当前进度",
+  "design_process": "任务=资产（asset_type=3000000000），用status表示状态机流转，用design_process记录当前进度。计焕负责\"什么时候推进\"，AutoTask负责\"推进什么\"",
+  "alternatives": "等OpenClaw修复失忆（不可控）",
+  "created_at": "2026-05-10 07:08:47",
+  "creator": "蜜幂",
+  "updated_at": "",
+  "updater": "",
+  "supplement": "",
+  "notes": "与计焕配合：定时触发→AutoTask。与息焕配合：失忆后读取任务状态",
+  "status": 1000200000,
+  "parent_uid": "b7469653-c60d-442e-857b-cdff071c10a0",
+  "sort_order": 0
+}

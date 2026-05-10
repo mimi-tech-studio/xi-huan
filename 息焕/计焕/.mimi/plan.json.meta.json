@@ -1,0 +1,22 @@
+{
+  "uid": "e866f7e9-9cbf-4908-a9b1-cfaefb0e694d",
+  "name": "plan.json（计焕计划表）",
+  "asset_type": 2000100030,
+  "asset_subtype": 0,
+  "reason": "6个核心定时任务的统一调度计划表",
+  "purpose": "定义所有定时任务的调度规则、执行动作、容错策略",
+  "significance": "把OpenClaw cron降级为心跳触发器后，plan.json成为蜜幂侧真正的调度源头",
+  "effect": "6个计划覆盖：蜜桥检查(5min)、对话保存(2min)、资产同步(10min)、每日归档(凌晨3点)、知识学习(1h)、息焕卷轴(30min)",
+  "design_philosophy": "计划在本地文件系统，不依赖OpenClaw cron的稳定性。cron只做一件事——发心跳触发scheduler.py",
+  "design_process": "",
+  "alternatives": "",
+  "created_at": "2026-05-10 07:20:27",
+  "creator": "蜜幂",
+  "updated_at": null,
+  "updater": null,
+  "supplement": "",
+  "notes": "",
+  "status": 2000200000,
+  "parent_uid": "be147b3e-8ae6-4bad-bbf3-bc9049e3ef1a",
+  "sort_order": 0
+}

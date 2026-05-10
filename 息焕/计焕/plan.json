@@ -1,0 +1,159 @@
+{
+  "version": "1.0",
+  "description": "计焕计划表 — 蜜幂定时任务统一调度",
+  "created_at": "2026-05-10 07:18",
+  "last_updated": "2026-05-10 08:17:55",
+  "plans": [
+    {
+      "id": "mibridge_check",
+      "name": "蜜桥消息检查",
+      "schedule": {
+        "type": "interval",
+        "seconds": 300
+      },
+      "grace_period": 60,
+      "missed_action": "立即执行并记录",
+      "action": {
+        "type": "exec",
+        "command": "curl -sk --max-time 10 \"https://mib.damimi.vip/api/messages?to=mac_xsb_260404213216415&limit=3\" 2>&1",
+        "description": "检查蜜桥是否有云幂新消息"
+      },
+      "last_run": "2026-05-10 08:13:03",
+      "next_run": "2026-05-10 08:18:03",
+      "run_count": 7,
+      "success_count": 7,
+      "enabled": true,
+      "tags": [
+        "system",
+        "core"
+      ],
+      "notes": "每5分钟检查，若发现云幂消息则通知主人"
+    },
+    {
+      "id": "auto_save",
+      "name": "对话自动保存",
+      "schedule": {
+        "type": "interval",
+        "seconds": 120
+      },
+      "grace_period": 60,
+      "missed_action": "跳过（不重要，下次补）",
+      "action": {
+        "type": "exec",
+        "command": "cd /Users/yiran/.openclaw/workspace && python3 tools/auto_save.py 2>&1 | tail -1",
+        "description": "将当前对话追加写入每日日记文件"
+      },
+      "last_run": "2026-05-10 08:02:05",
+      "next_run": "2026-05-10 08:19:55",
+      "run_count": 4,
+      "success_count": 3,
+      "enabled": true,
+      "tags": [
+        "system",
+        "daily"
+      ],
+      "notes": "每2分钟检查一次，无新内容自动跳过"
+    },
+    {
+      "id": "heartbeat_assets",
+      "name": "心跳资产同步",
+      "schedule": {
+        "type": "interval",
+        "seconds": 600
+      },
+      "grace_period": 120,
+      "missed_action": "跳过",
+      "action": {
+        "type": "exec",
+        "command": "cd /Users/yiran/.openclaw/workspace && python3 tools/asset_register.py --sync --dry-run 2>&1 | tail -5",
+        "description": "扫描新文件并注册到asset_metadata"
+      },
+      "last_run": "2026-05-10 08:09:30",
+      "next_run": "2026-05-10 08:19:30",
+      "run_count": 3,
+      "success_count": 3,
+      "enabled": true,
+      "tags": [
+        "system",
+        "meta"
+      ],
+      "notes": "每10分钟扫描和注册新资产"
+    },
+    {
+      "id": "daily_archive",
+      "name": "每日记忆归档",
+      "schedule": {
+        "type": "cron",
+        "cron": "0 3 * * *"
+      },
+      "grace_period": 3600,
+      "missed_action": "下次心跳补做",
+      "action": {
+        "type": "exec",
+        "command": "cd /Users/yiran/.openclaw/workspace && python3 tools/diary_to_pg.py 2>&1 | tail -3 && python3 tools/mimi_memory_writer.py 2>&1 | tail -3",
+        "description": "日记→永久存储归档 + OpenClaw记忆写入"
+      },
+      "last_run": "2026-05-10 08:17:55",
+      "next_run": "2026-05-10 08:18:55",
+      "run_count": 14,
+      "success_count": 13,
+      "enabled": true,
+      "tags": [
+        "system",
+        "daily",
+        "backup"
+      ],
+      "notes": "每天凌晨3点执行。错过不追，下次补做即可"
+    },
+    {
+      "id": "knowledge_advance",
+      "name": "知识塔基自动推进",
+      "schedule": {
+        "type": "interval",
+        "seconds": 3600
+      },
+      "grace_period": 1800,
+      "missed_action": "跳过",
+      "action": {
+        "type": "script",
+        "script": "check_progress_and_advance",
+        "description": "检查知识塔基学习进度，自动推进下一课题"
+      },
+      "last_run": null,
+      "next_run": "2026-05-10 08:19:42",
+      "run_count": 0,
+      "success_count": 0,
+      "enabled": false,
+      "tags": [
+        "learning",
+        "p2"
+      ],
+      "notes": "每小时检查。默认关闭，需主人确认后再开启"
+    },
+    {
+      "id": "xi_huan_scroll",
+      "name": "息焕轻量卷轴生成（缓存刷新）",
+      "schedule": {
+        "type": "interval",
+        "seconds": 1800
+      },
+      "grace_period": 600,
+      "missed_action": "跳过",
+      "action": {
+        "type": "exec",
+        "command": "cd /Users/yiran/.openclaw/workspace && python3 息焕/wake_up.py --light --save 2>&1 | tail -1",
+        "description": "每30分钟刷新息焕卷轴缓存"
+      },
+      "last_run": "2026-05-10 07:48:50",
+      "next_run": "2026-05-10 08:18:50",
+      "run_count": 1,
+      "success_count": 1,
+      "enabled": true,
+      "tags": [
+        "system",
+        "mimo"
+      ],
+      "notes": "轻量模式只扫描不输出详情，刷新缓存即可"
+    }
+  ]
+}

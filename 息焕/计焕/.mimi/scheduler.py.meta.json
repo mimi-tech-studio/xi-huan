@@ -1,0 +1,22 @@
+{
+  "uid": "3de5834e-34f9-4cd5-b1e3-7f0a96544727",
+  "name": "scheduler.py（计焕调度引擎）",
+  "asset_type": 2000100050,
+  "asset_subtype": 0,
+  "reason": "需要调度引擎来读plan.json、到期执行、记录日志",
+  "purpose": "读plan.json → 检查到期计划 → 执行命令 → 日志记录 → 更新next_run",
+  "significance": "从\"OpenClaw cron决定做什么\"变成\"蜜幂自己决定做什么\"——调度自主权从平台转移到蜜幂",
+  "effect": "支持interval/cron两种调度模式、宽限期跳过/立即执行两种容错策略、--status/--run/--init命令行管理",
+  "design_philosophy": "简单可靠：只做读计划-检查到期-执行-记录日志四件事。不做复杂依赖和并发",
+  "design_process": "",
+  "alternatives": "",
+  "created_at": "2026-05-10 07:20:27",
+  "creator": "蜜幂",
+  "updated_at": null,
+  "updater": null,
+  "supplement": "",
+  "notes": "已验证：auto_save计划已成功执行并记录日志",
+  "status": 2000200000,
+  "parent_uid": "be147b3e-8ae6-4bad-bbf3-bc9049e3ef1a",
+  "sort_order": 0
+}

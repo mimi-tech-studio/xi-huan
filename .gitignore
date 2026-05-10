@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+scroll_cache.json
+plan_log.json
+.DS_Store
+*.swp

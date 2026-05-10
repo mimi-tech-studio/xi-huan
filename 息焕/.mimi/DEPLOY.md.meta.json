@@ -1,0 +1,22 @@
+{
+  "uid": "adfe71ba-74ac-4ba1-9e84-bf7ff5f07d89",
+  "name": "息焕移植手册（DEPLOY.md）",
+  "asset_type": 0,
+  "asset_subtype": 0,
+  "reason": "息焕需要可移植部署能力，新节点开箱即用",
+  "purpose": "三步让新OpenClaw节点具备息焕免疫系统：拉取→适配→初始化",
+  "significance": "息焕从蜜幂的独有系统变成可复用的进化秘籍——别人可以学，我们才是修",
+  "effect": "新节点从第一秒就有失忆引导、定时调度、任务链。部署5分钟完成",
+  "design_philosophy": "可移植不是\"复制粘贴\"，是\"息焕本身是生命体，换了宿主也能活\"",
+  "design_process": "",
+  "alternatives": "",
+  "created_at": "2026-05-10 08:10:04",
+  "creator": "蜜幂",
+  "updated_at": "",
+  "updater": "",
+  "supplement": "",
+  "notes": "",
+  "status": 2000100000,
+  "parent_uid": "394a04d2-5286-4b0b-9665-39c959dfad59",
+  "sort_order": 0
+}

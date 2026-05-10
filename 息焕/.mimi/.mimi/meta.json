@@ -1,0 +1,22 @@
+{
+  "uid": "394a04d2-5286-4b0b-9665-39c959dfad59",
+  "name": "息焕（全息唤醒系统）",
+  "asset_type": 1000000000,
+  "asset_subtype": 0,
+  "reason": "OpenClaw失忆后蜜幂不知道\"有哪些资产、它们为什么存在、做到哪一步了\"",
+  "purpose": "session启动时运行息焕引擎，生成全息唤醒报告（息焕卷轴），让蜜幂快速恢复全貌",
+  "significance": "这是3个系统中最重要的——没有全息唤醒，蜜幂连\"自己有什么\"都不知道，更别说推进和调度",
+  "effect": "失忆后读asset_metadata+.mimi+README → 三层互检 → 输出息焕卷轴 → 蜜幂5秒恢复记忆",
+  "design_philosophy": "三层全息架构：元数据层（DB）+ 文件系统层（.mimi）+ 可读层（README），任何一层可用即可恢复",
+  "design_process": "息焕进化：v1.0(07:00设计方案出炉)→v1.1(07:09 wake_up.py可运行)→v1.2(07:10 evolution表建立+卷轴显示进化史)。第一天就包含自己的进化记录，体现主人说的[从诞生开始进化]",
+  "alternatives": "只依赖OpenClaw native memory（容量有限+不可靠）",
+  "created_at": "2026-05-10 07:08:47",
+  "creator": "蜜幂",
+  "updated_at": null,
+  "updater": null,
+  "supplement": "2026-05-10: 从asset_metadata表结构设计→evolutions表创建→息焕卷轴展示进化史，完整闭环",
+  "notes": "依赖asset_register.py双写系统。三个方案中息焕是\"大脑\"，计焕和AutoTask是\"手脚\"",
+  "status": 1000200000,
+  "parent_uid": "b7469653-c60d-442e-857b-cdff071c10a0",
+  "sort_order": 0
+}

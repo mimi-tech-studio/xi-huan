@@ -1,0 +1,22 @@
+{
+  "uid": "7b6d152e-0f50-4d0b-8c8f-b6f600698d97",
+  "name": "息焕README（全息唤醒设计文档）",
+  "asset_type": 2000100020,
+  "asset_subtype": 0,
+  "reason": "息焕系统的设计说明书",
+  "purpose": "记录息焕的三层全息架构设计、失忆恢复流程",
+  "significance": "如果未来蜜幂完全失忆到连wake_up.py都不记得，读这个README可以重建息焕",
+  "effect": "三层全息架构图示 + 失忆恢复流程图 + 实现清单",
+  "design_philosophy": "README本身也是息焕系统的一部分——三层互检保证了即使系统文件丢失，README也能帮助重建",
+  "design_process": "",
+  "alternatives": "",
+  "created_at": "2026-05-10 07:09:30",
+  "creator": "蜜幂",
+  "updated_at": "",
+  "updater": "",
+  "supplement": "",
+  "notes": "",
+  "status": 2000200000,
+  "parent_uid": "394a04d2-5286-4b0b-9665-39c959dfad59",
+  "sort_order": 0
+}
